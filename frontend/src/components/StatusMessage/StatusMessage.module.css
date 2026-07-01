@@ -1,0 +1,44 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.icon {
+  width: 3rem;
+  height: 3rem;
+  opacity: 0.5;
+}
+
+.message {
+  font-size: 1.1rem;
+  color: var(--color-text-muted);
+  max-width: 360px;
+}
+
+.error .icon {
+  color: var(--color-dead);
+  opacity: 0.8;
+}
+
+.error .message {
+  color: var(--color-text);
+}
+
+.spinner {
+  display: inline-block;
+  width: 3rem;
+  height: 3rem;
+  border: 3px solid var(--color-border);
+  border-top-color: var(--color-accent);
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
